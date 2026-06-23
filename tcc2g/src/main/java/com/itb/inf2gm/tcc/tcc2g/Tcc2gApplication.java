@@ -8,6 +8,7 @@ public class Tcc2gApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(Tcc2gApplication.class, args);
+		System.out.println("Api start port 67");
 	}
 
 }
